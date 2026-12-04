@@ -117,7 +117,7 @@ Because a work list is an ordinary collection in open metadata, it can be seen i
 
 Resource Locator displays the resources that are described in open metadata, so it shows whatever has been catalogued: the [assets](/concepts/asset) created by Egeria's integration connectors as they catalog databases, file systems, event brokers and APIs; the [digital products](/concepts/digital-product) defined by product managers; the measurements recorded by [surveys](/concepts/survey-report); and the lineage captured from running pipelines.  The more of this that is in place, the more each resource page has to say.
 
-Resource Locator and [Resource Explorer](/user-interfaces/resource-explorer/overview) are two sides of the same activity.  Resource Explorer is for the curator: it surveys resources that are not yet in the catalog and publishes what is worth keeping.  Resource Locator is for the consumer who then needs to find and understand those resources.
+Resource Locator and [Resource Explorer](/user-interfaces/resource-explorer/overview) are two sides of the same activity.  Resource Explorer is for exploring: it surveys resources that are not yet in the catalog, helps people find what is useful, and publishes what is worth keeping.  Resource Locator is for people who then need to find and understand those resources in the catalog.
 
 !!! info "Further information"
     * [The Catalog](/user-interfaces/the-catalog/overview) - the technical view of the same assets.
