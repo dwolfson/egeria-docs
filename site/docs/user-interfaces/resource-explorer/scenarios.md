@@ -1,11 +1,11 @@
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
 <!-- Copyright Contributors to the Egeria project. -->
 
---8<-- "snippets/content-status/tech-preview.md"
+--8<-- "snippets/resource-explorer-tech-preview.md"
 
 # Example scenarios
 
-These scenarios show the stages of [Resource Explorer](/user-interfaces/resource-explorer/overview) working together on realistic jobs.  They use the [Coco Pharmaceuticals](/practices/coco-pharmaceuticals) demonstration data, which is fictional, together with public open data and public code repositories.  Each one names the people involved, the resources, the path through Resource Explorer and what lands in Egeria.  They describe outcomes rather than screens: [How Resource Explorer works](/user-interfaces/resource-explorer/how-it-works) explains the ideas they rely on.
+These scenarios show the stages of [Resource Explorer](/user-interfaces/resource-explorer/overview) working together on realistic jobs.  They use the [Coco Pharmaceuticals](/practices/coco-pharmaceuticals) demonstration data, which is fictional, together with public open data and public code repositories.  Each one names the people involved, the resources, the path through Resource Explorer and what is published to Egeria.  They describe outcomes rather than screens: [How Resource Explorer works](/user-interfaces/resource-explorer/how-it-works) explains the ideas they rely on.
 
 We are looking for feedback on Resource Explorer: tell us what works for you and what does not by using the **Feedback** button on its screen, by raising an issue in the [egeria-trellis repository :material-github:](https://github.com/odpi/egeria-trellis/issues){ target=gh }, or by joining us on [Slack :fontawesome-brands-slack:](https://slack.lfaidata.foundation){ target=slack }.
 
@@ -32,7 +32,7 @@ We are looking for feedback on Resource Explorer: tell us what works for you and
 7. **Curate:** include or leave out each schema, table and folder.
 8. **Publish**, and check that it arrived.
 
-### What lands in Egeria
+### What is published to Egeria
 
 The investigation as a project; a survey report with its annotations for each resource; the chosen schemas, tables and folders as assets; and Peter's tags, notes and ratings, under Peter's name.
 
@@ -53,18 +53,18 @@ A folder of fictional files in the demonstration environment, such as the `loadi
 
 ### The path through Resource Explorer
 
-1. Register the folder.  Its *reach line* says whether Egeria itself can read it.
+1. Register the folder.  A line on the folder's page tells you whether Egeria itself can read it.
 2. Run the scouting survey: counts, sizes, file types and signs of a recognisable layout.
-3. Read what the walk measured, and the folders that describe themselves with a README or similar file.
+3. Read what the folder scan measured, and the folders that describe themselves with a README or similar file.
 4. Run the analysis survey.  It profiles the columns of the data files, reads the narrative files, proposes matches to Egeria's [data classes](/concepts/data-class), finds duplicate files and reports who can read what.  Nothing is written into the folder, and the data-class matches are only proposals.
 5. In **Curate**, confirm the data-class matches that are right, and reject the rest.
 6. Publish the folder, then the confirmed data-class matches.
 
-Where Egeria can read the folder, Egeria's own folder survey can also be run from the folder's card in Resource Explorer.
+Where Egeria can read the folder, Egeria's own folder survey can also be run from the folder's page in Resource Explorer.
 
-### What lands in Egeria
+### What is published to Egeria
 
-The folder's asset and its survey report; one data-class annotation for each match that Tanya confirmed; and Egeria's own folder survey, when it was run from the folder's card.
+The folder's asset and its survey report; one data-class annotation for each match that Tanya confirmed; and Egeria's own folder survey, when it was run from the folder's page.
 
 ### What to read next
 
@@ -87,14 +87,14 @@ Datasets listed on a public open-data portal, such as a CKAN portal, that an adm
 2. Search the registered portal.
 3. Choose the rows that look right, and import them.
 4. Read each dataset's page.  Where the portal gave no value, the page says *not reported by this source*, which is not the same as zero or empty.
-5. Scout the shortlist, and winnow it.
+5. Scout the shortlist, and narrow it down.
 6. Profile what is left.
-7. Publish one dataset to Egeria.  Each step of the publish reports its own result, and pressing **Publish** again picks up where it stopped, rather than creating a second copy.
+7. Publish one dataset to Egeria.  Each step of the publish reports its own result, and clicking **Publish** again picks up where it stopped, rather than creating a second copy.
 8. Look again later, to see whether the portal has changed the datasets.
 
 Profiling and publishing a dataset are available from the Trellis 6.3 technical preview onwards.
 
-### What lands in Egeria
+### What is published to Egeria
 
 The chosen dataset as an asset, with its publisher, its coverage where the portal stated it, and its licence, written as Callie.
 
@@ -119,10 +119,10 @@ A public code repository, such as the OpenLineage repository from the first scen
 3. Run architecture recovery, in **Analysis**.
 4. Read the proposed components.  Each one shows its evidence, which may be a package manifest, a deployment file, markers in the code or coupling between modules; its shape; and a confidence from 0 to 100.  A proposal is one tool's best reading of the code, not a statement of what the architecture is.
 5. In **Curate**, under **Structure**, accept or reject the proposed components and blueprints.  Accepting writes nothing to Egeria on its own.
-6. Publish.  The control names what it will write, for example "Publish 3 components · 1 blueprint".
+6. Publish.  The **Publish** button names what it will write, for example "Publish 3 components, 1 blueprint".
 7. Read the result for each item: written, already there, failed with Egeria's reason, or not permitted.
 
-### What lands in Egeria
+### What is published to Egeria
 
 The accepted components as [solution components](/concepts/solution-component) and a [solution blueprint](/concepts/solution-blueprint), written as Erin, together with the repository's survey report.
 

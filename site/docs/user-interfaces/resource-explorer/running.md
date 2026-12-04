@@ -1,7 +1,7 @@
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
 <!-- Copyright Contributors to the Egeria project. -->
 
---8<-- "snippets/content-status/tech-preview.md"
+--8<-- "snippets/resource-explorer-tech-preview.md"
 
 # Running Resource Explorer
 
@@ -23,7 +23,7 @@ Resource Explorer is one of the [Trellis](/concepts/trellis) applications in the
 
 ## What it needs
 
-* **An Egeria platform, release 6.3 or later.**  Egeria is the catalog of record for what Resource Explorer publishes, and also its identity provider: there is no separate Resource Explorer account, so without Egeria nobody can sign in.
+* **An Egeria platform, release 6.3 or later.**  Egeria is the shared catalog that Resource Explorer publishes to, and also its identity provider: there is no separate Resource Explorer account, so without Egeria nobody can sign in.
 * **PostgreSQL with the pgvector extension.**  Resource Explorer keeps its working state, such as survey results and decisions not yet published, and its search index in PostgreSQL.  By default it shares the PostgreSQL that the other Trellis applications use.
 * **A language-model server.**  By default this is a local [Ollama](https://ollama.com) server.  Hosted models can be configured instead.
 
@@ -37,7 +37,7 @@ Resource Explorer is one of the [Trellis](/concepts/trellis) applications in the
 * surveys that Egeria starts on Resource Explorer's engine host (see below);
 * keeping the reference lists that Resource Explorer relies on present in Egeria, such as the list of [valid values](/concepts/valid-value-definition) for investigation purposes and the [data classes](/concepts/data-class) it matches against.  It only adds what is missing: it never changes or deletes an entry.
 
-The service account never stands in for a person who pressed a button.  If a person's sign-in has expired before their run publishes, nothing is published, and the run says so.  Work in a creator-only investigation never runs as the service account: its owner runs it while signed in.
+The service account never acts for a person who started something themselves.  If a person's sign-in has expired before their run publishes, nothing is published, and the run tells you so.  Work in a creator-only investigation never runs as the service account: its owner runs it while signed in.
 
 **Administrators** are named in Resource Explorer's configuration.  Only they can use the administration actions described below.
 
@@ -45,7 +45,7 @@ The service account never stands in for a person who pressed a button.  If a per
 
 Resource Explorer's worker can act as an [engine host](/concepts/engine-host) for Egeria.  Egeria then sees Resource Explorer as a [survey action engine](/concepts/survey-action-engine), and an [engine action](/concepts/engine-action) that Egeria creates for it is run by Resource Explorer, which reports the result back to Egeria as a native engine host does.
 
-This is off unless an administrator turns it on, and the engine must also be declared in Egeria; **Admin › Reconcile › Repair** can make the declaration.  The engine host works as Resource Explorer's service account, and records who asked for each action.  It leaves alone any action whose target is in a creator-only investigation.
+This is off unless an administrator turns it on, and the engine must also be declared in Egeria; **Admin > Reconcile > Repair** can make the declaration.  The engine host works as Resource Explorer's service account, and records who asked for each action.  It leaves alone any action whose target is in a creator-only investigation.
 
 ## Governance zones and who may curate
 
@@ -55,7 +55,7 @@ Who may curate and publish follows Egeria's own security:
 
 * A person who is not signed in may not.
 * Where zones are not in use, any signed-in person may.
-* Where zones are in use, Resource Explorer checks, before it writes, what Egeria's own zone security would allow that person to do for every operation the action needs.  An item that is not permitted says so, with the reason, and the rest of the action goes on.
+* Where zones are in use, Resource Explorer checks, before it writes, what Egeria's own zone security would allow that person to do for every operation the action needs.  An item that is not permitted shows that, with the reason, and the rest of the action goes on.
 
 See [governance zoning](/features/governance-zoning/overview) for how zones control who can see and change what.
 
@@ -63,7 +63,7 @@ See [governance zoning](/features/governance-zoning/overview) for how zones cont
 
 The **Admin** panel has four areas:
 
-* **Configure:** annotation types, groups, repository discovery sources, the question catalog, API fetch addresses, value-profile settings and Egeria's mounts.
+* **Configure:** annotation types, groups, repository discovery sources, the question catalog, API fetch addresses, value-profile settings and the folders that Egeria can read.
 * **Reconcile:** bringing Resource Explorer and Egeria back into line: alignment, links, the publish queue and repairs.
 * **Observe:** background work, the feedback people have given, and the logs.
 * **Open data:** the open-data portals that people can search, and their datasets.

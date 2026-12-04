@@ -1,7 +1,7 @@
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
 <!-- Copyright Contributors to the Egeria project. -->
 
---8<-- "snippets/content-status/tech-preview.md"
+--8<-- "snippets/resource-explorer-tech-preview.md"
 
 # Extending Resource Explorer
 
@@ -14,10 +14,10 @@ We are looking for feedback on Resource Explorer: tell us what works for you and
 | You add | How | Where it appears |
 |---|---|---|
 | **An analysis** | A small Python package that declares what it measures.  Installing the package registers it. | On the resource's **Survey & analyses** tab, in the answers to the questions it serves, in chat answers that cite its results, and in Curate, where each measure can be published or kept in Resource Explorer. |
-| **A question** | A row in the question catalog, or **+ Add question** under **Admin › Configure › Question Catalog**. | On its stage's **Questions** tab, ordered by purpose. |
+| **A question** | A row in the question catalog, or **+ Add question** under **Admin > Configure > Question Catalog**. | On its stage's **Questions** tab, ordered by purpose. |
 | **A survey definition** | A Dr.Egeria document that names the steps to run and where each runs. | Among the survey definitions on the resource's **Survey & analyses** tab. |
 | **A perspective or a purpose** | A value in a valid-value list in Egeria. | Perspectives in the filter on the questions; purposes on investigations, where they order the questions. |
-| **A setting** | **Admin › Configure**: annotation types, groups, API fetch addresses, value-profile settings and Egeria's mounts, among others. | In the words and thresholds that the cards use. |
+| **A setting** | **Admin > Configure**: annotation types, groups, API fetch addresses, value-profile settings and the folders that Egeria can read, among others. | In the words and thresholds that the answers use. |
 
 [How Resource Explorer works](/user-interfaces/resource-explorer/how-it-works) explains questions, analyses, surveys, stages and perspectives.
 
@@ -48,7 +48,7 @@ A question is a row in the question catalog.  The row names:
 * the purposes and perspectives it serves;
 * the analysis that answers it.
 
-A new question appears on its stage's **Questions** tab, ordered by purpose.  Its identifier never changes afterwards, even if its wording does, because past answers refer to it.  Administrators can browse the catalog, add a question and retire one under **Admin › Configure › Question Catalog**.
+A new question appears on its stage's **Questions** tab, ordered by purpose.  Its identifier never changes afterwards, even if its wording does, because past answers refer to it.  Administrators can browse the catalog, add a question and retire one under **Admin > Configure > Question Catalog**.
 
 ## A survey definition
 

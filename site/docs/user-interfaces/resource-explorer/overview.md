@@ -1,11 +1,11 @@
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
 <!-- Copyright Contributors to the Egeria project. -->
 
---8<-- "snippets/content-status/tech-preview.md"
+--8<-- "snippets/resource-explorer-tech-preview.md"
 
 # Resource Explorer
 
-**Resource Explorer** lets you look at resources that are not yet in the catalog, such as databases, file systems and code repositories, and find out what they hold and whether they matter.  You then publish into Egeria only what proves worth keeping.
+**Resource Explorer** lets you look at resources that are not yet in the catalog, such as open data, databases, file systems and code repositories, and find out what they hold and whether they are useful to you.  You then publish into Egeria only what proves worth keeping.
 
 We are looking for feedback on Resource Explorer: tell us what works for you and what does not by using the **Feedback** button on its screen, by raising an issue in the [egeria-trellis repository :material-github:](https://github.com/odpi/egeria-trellis/issues){ target=gh }, or by joining us on [Slack :fontawesome-brands-slack:](https://slack.lfaidata.foundation){ target=slack }.
 
@@ -38,7 +38,8 @@ Different people come to Resource Explorer with different first questions:
 
 | Who | Their first question | Start with |
 |---|---|---|
-| **Data stewards, analysts and curators** new to a set of data | What is here, what matters, and what is worth cataloging? | [How Resource Explorer works](/user-interfaces/resource-explorer/how-it-works) and the [Example scenarios](/user-interfaces/resource-explorer/scenarios) |
+| **Researchers, scientists, engineers and analysts** looking for data and code that already exist | What open data, file systems, databases and repositories are there, and which are useful for my work? | [How Resource Explorer works](/user-interfaces/resource-explorer/how-it-works) and the [Example scenarios](/user-interfaces/resource-explorer/scenarios) |
+| **Data stewards and curators** new to a set of data | What is here, what matters, and what is worth cataloging? | [How Resource Explorer works](/user-interfaces/resource-explorer/how-it-works) and the [Example scenarios](/user-interfaces/resource-explorer/scenarios) |
 | **Data engineers, platform owners and database administrators**, and also security practitioners and architects | What is this source, how is it built, what depends on it, and is it safe? | [How Resource Explorer works](/user-interfaces/resource-explorer/how-it-works) and the [Example scenarios](/user-interfaces/resource-explorer/scenarios) |
 | **Egeria administrators** installing it | What does it need, how does it sign people in, and what does it write as whom? | [Running Resource Explorer](/user-interfaces/resource-explorer/running) |
 | **Egeria developers** extending it with analyses, questions or surveys | How do I add a check without changing Resource Explorer? | [Extending Resource Explorer](/user-interfaces/resource-explorer/extending) |
@@ -49,13 +50,13 @@ On the screen these interests appear as [perspectives](/concepts/perspective), w
 
 Resource Explorer keeps three promises on every screen:
 
-* **Nothing you decide reaches Egeria until a person presses Publish.**  A survey run on a resource linked to a project in Egeria publishes its results when it finishes, and the run dialog says so before you confirm.
+* **Your decisions reach Egeria only when you publish them.**  Survey results depend on what runs the survey: a survey that Egeria runs writes its results to Egeria as it runs; a Resource Explorer survey on a resource linked to a project in Egeria publishes its results when it finishes, and the run dialog tells you so before you confirm; any other Resource Explorer survey keeps its results in Resource Explorer until you publish them.  [Publishing to Egeria](/user-interfaces/resource-explorer/how-it-works#publishing-to-egeria) has the details.
 * **"Nothing found" is never shown as "not looked at".**  One means that somebody measured and there was nothing.  The other means that nobody has looked yet.
 * **Every answer shows where it came from.**
 
 ## How it fits with Egeria
 
-Egeria is the catalog of record, and it is also the identity provider.  You sign in to Resource Explorer with your Egeria user identity, and it reads from and writes to Egeria as you.  An investigation is recorded in Egeria as a [project](/concepts/project), the resources it covers as a [collection](/concepts/collection), and survey results as [survey reports](/concepts/survey-report) with their annotations.
+Egeria is the shared catalog, and it is also the identity provider.  You sign in to Resource Explorer with your Egeria user identity, and it reads from and writes to Egeria as you.  An investigation that you publish, or connect to a project that is already in Egeria, is recorded there as a [project](/concepts/project), the resources it covers as a [collection](/concepts/collection), and survey results as [survey reports](/concepts/survey-report) with their annotations.
 
 While you explore, Resource Explorer keeps its working results in its own store.  That store is working state, not a second catalog: running the surveys again rebuilds it, and Egeria holds what you publish.
 
@@ -63,7 +64,7 @@ Resource Explorer is one of the [Trellis](/concepts/trellis) applications, Egeri
 
 ## Resource Explorer and Resource Locator
 
-Resource Explorer and [Resource Locator](/user-interfaces/resource-locator/overview) are two sides of the same activity.  Resource Explorer is for the curator: it surveys resources that are not yet in the catalog and publishes what is worth keeping.  Resource Locator is for the consumer, who then needs to find and understand those resources.  The work lists that Resource Explorer publishes appear in Resource Locator too.
+Resource Explorer and [Resource Locator](/user-interfaces/resource-locator/overview) are two sides of the same activity.  Resource Explorer is for exploring: it surveys resources that are not yet in the catalog, helps you find what is useful, and publishes what is worth keeping.  Resource Locator is for finding and understanding the resources that are already in the catalog.  The work lists that Resource Explorer publishes appear in Resource Locator too.
 
 ## Try it
 
