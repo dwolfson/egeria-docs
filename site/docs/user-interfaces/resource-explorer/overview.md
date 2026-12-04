@@ -41,7 +41,7 @@ Different people come to Resource Explorer with different first questions:
 | **Data stewards, analysts and curators** new to a set of data | What is here, what matters, and what is worth cataloging? | [How Resource Explorer works](/user-interfaces/resource-explorer/how-it-works) and the [Example scenarios](/user-interfaces/resource-explorer/scenarios) |
 | **Data engineers, platform owners and database administrators**, and also security practitioners and architects | What is this source, how is it built, what depends on it, and is it safe? | [How Resource Explorer works](/user-interfaces/resource-explorer/how-it-works) and the [Example scenarios](/user-interfaces/resource-explorer/scenarios) |
 | **Egeria administrators** installing it | What does it need, how does it sign people in, and what does it write as whom? | *Running Resource Explorer* |
-| **Egeria developers** extending it with analyses, questions or surveys | How do I add a check without changing Resource Explorer? | *Extending Resource Explorer* |
+| **Egeria developers** extending it with analyses, questions or surveys | How do I add a check without changing Resource Explorer? | [Extending Resource Explorer](/user-interfaces/resource-explorer/extending) |
 
 On the screen these interests appear as [perspectives](/concepts/perspective), which filter the questions.  A perspective is not a job title, and one person may use several.
 

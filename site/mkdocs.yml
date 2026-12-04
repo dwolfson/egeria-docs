@@ -87,6 +87,7 @@ nav:
               - Resource Explorer: user-interfaces/resource-explorer/overview.md
               - How it works: user-interfaces/resource-explorer/how-it-works.md
               - Example scenarios: user-interfaces/resource-explorer/scenarios.md
+              - Extending Resource Explorer: user-interfaces/resource-explorer/extending.md
           - The Catalog: user-interfaces/the-catalog/overview.md
           - Egeria Operations: user-interfaces/egeria-operations/overview.md
           - Egeria Audit: user-interfaces/egeria-audit/overview.md
