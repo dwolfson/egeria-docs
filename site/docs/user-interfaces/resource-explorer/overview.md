@@ -40,7 +40,7 @@ Different people come to Resource Explorer with different first questions:
 |---|---|---|
 | **Data stewards, analysts and curators** new to a set of data | What is here, what matters, and what is worth cataloging? | [How Resource Explorer works](/user-interfaces/resource-explorer/how-it-works) and the [Example scenarios](/user-interfaces/resource-explorer/scenarios) |
 | **Data engineers, platform owners and database administrators**, and also security practitioners and architects | What is this source, how is it built, what depends on it, and is it safe? | [How Resource Explorer works](/user-interfaces/resource-explorer/how-it-works) and the [Example scenarios](/user-interfaces/resource-explorer/scenarios) |
-| **Egeria administrators** installing it | What does it need, how does it sign people in, and what does it write as whom? | *Running Resource Explorer* |
+| **Egeria administrators** installing it | What does it need, how does it sign people in, and what does it write as whom? | [Running Resource Explorer](/user-interfaces/resource-explorer/running) |
 | **Egeria developers** extending it with analyses, questions or surveys | How do I add a check without changing Resource Explorer? | [Extending Resource Explorer](/user-interfaces/resource-explorer/extending) |
 
 On the screen these interests appear as [perspectives](/concepts/perspective), which filter the questions.  A perspective is not a job title, and one person may use several.
@@ -68,7 +68,7 @@ Resource Explorer and [Resource Locator](/user-interfaces/resource-locator/overv
 ## Try it
 
 * **The public demo environment.**  Resource Explorer can be tried on the public Egeria demo environment, with nothing to install.  [Try Egeria](/try-egeria/overview) describes how to reach it.  It is shared and is reset from time to time, so do not keep work there that you need.
-* **Egeria Workspaces.**  Resource Explorer runs as an optional runtime of [Egeria Workspaces](/egeria-workspaces), opened from the portal with single sign-on.  *Running Resource Explorer* describes this, and the other ways to run it.
+* **Egeria Workspaces.**  Resource Explorer runs as an optional runtime of [Egeria Workspaces](/egeria-workspaces), opened from the portal with single sign-on.  [Running Resource Explorer](/user-interfaces/resource-explorer/running) describes this, and the other ways to run it.
 
 !!! info "Further information"
     * [Trellis](/concepts/trellis) - the family of applications that Resource Explorer belongs to.
