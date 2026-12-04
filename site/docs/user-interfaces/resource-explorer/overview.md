@@ -38,8 +38,8 @@ Different people come to Resource Explorer with different first questions:
 
 | Who | Their first question | Start with |
 |---|---|---|
-| **Data stewards, analysts and curators** new to a set of data | What is here, what matters, and what is worth cataloging? | *How Resource Explorer works* and the *Example scenarios* |
-| **Data engineers, platform owners and database administrators**, and also security practitioners and architects | What is this source, how is it built, what depends on it, and is it safe? | *How Resource Explorer works* and the *Example scenarios* |
+| **Data stewards, analysts and curators** new to a set of data | What is here, what matters, and what is worth cataloging? | [How Resource Explorer works](/user-interfaces/resource-explorer/how-it-works) and the *Example scenarios* |
+| **Data engineers, platform owners and database administrators**, and also security practitioners and architects | What is this source, how is it built, what depends on it, and is it safe? | [How Resource Explorer works](/user-interfaces/resource-explorer/how-it-works) and the *Example scenarios* |
 | **Egeria administrators** installing it | What does it need, how does it sign people in, and what does it write as whom? | *Running Resource Explorer* |
 | **Egeria developers** extending it with analyses, questions or surveys | How do I add a check without changing Resource Explorer? | *Extending Resource Explorer* |
 
