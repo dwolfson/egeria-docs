@@ -68,7 +68,7 @@ Resource Explorer and [Resource Locator](/user-interfaces/resource-locator/overv
 
 ## Try it
 
-* **The public demo environment.**  Resource Explorer can be tried on the public Egeria demo environment, with nothing to install.  [Try Egeria](/try-egeria/overview) describes how to reach it.  It is shared and is reset from time to time, so do not keep work there that you need.
+* **The public demo environment.**  Resource Explorer can be tried on the public Egeria demo environment, with nothing to install.  [Try Egeria](/try-egeria/overview) describes how to reach it.  It is shared, and its Egeria data is reset every day, so do not keep work there that you need.
 * **Egeria Workspaces.**  Resource Explorer runs as an optional runtime of [Egeria Workspaces](/egeria-workspaces), opened from the portal with single sign-on.  [Running Resource Explorer](/user-interfaces/resource-explorer/running) describes this, and the other ways to run it.
 
 !!! info "Further information"
