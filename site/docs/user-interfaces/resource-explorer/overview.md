@@ -49,7 +49,7 @@ On the screen these interests appear as [perspectives](/concepts/perspective), w
 
 Resource Explorer keeps three promises on every screen:
 
-* **Nothing reaches Egeria until a person presses Publish.**  Surveys, answers and decisions stay in Resource Explorer until then.
+* **Nothing you decide reaches Egeria until a person presses Publish.**  A survey run on a resource linked to a project in Egeria publishes its results when it finishes, and the run dialog says so before you confirm.
 * **"Nothing found" is never shown as "not looked at".**  One means that somebody measured and there was nothing.  The other means that nobody has looked yet.
 * **Every answer shows where it came from.**
 
