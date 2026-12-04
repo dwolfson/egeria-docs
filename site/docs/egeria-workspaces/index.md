@@ -32,7 +32,7 @@ There are also a number of containerized environments that you may wish to conne
 * MLFlow
 * Ollama
 * Dagster and Prefect
-* Resource Explorer and Egeria Advisor (the [Trellis](/concepts/trellis) AI applications, technical preview)
+* [Resource Explorer](/user-interfaces/resource-explorer/overview) and Egeria Advisor (the [Trellis](/concepts/trellis) AI applications, technical preview)
 
 As you activate [Egeria's solutions](/egeria-solutions), the associate runtimes are connected to Egeria.
 

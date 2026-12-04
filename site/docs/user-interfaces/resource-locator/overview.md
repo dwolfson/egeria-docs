@@ -109,7 +109,7 @@ A work list is a [collection](/concepts/collection) of the resources that you ar
 * **Copy** members of any list that you can see into a list of your own.
 * **Share** a list with a [team](/concepts/team) or [community](/concepts/community) that you belong to, and stop sharing it.
 
-Because a work list is an ordinary collection in open metadata, it can be seen in the other user interfaces too.  The lists published from Resource Explorer, part of [Trellis](/concepts/trellis), are shown alongside your own for the same reason; these are read-only, so copy what you want from them into a list of your own.
+Because a work list is an ordinary collection in open metadata, it can be seen in the other user interfaces too.  The lists published from [Resource Explorer](/user-interfaces/resource-explorer/overview), part of [Trellis](/concepts/trellis), are shown alongside your own for the same reason; these are read-only, so copy what you want from them into a list of your own.
 
 <!-- SCREENSHOT NEEDED: a work list with its members and reasons, e.g. resource-locator-work-list.png -->
 
@@ -117,7 +117,7 @@ Because a work list is an ordinary collection in open metadata, it can be seen i
 
 Resource Locator displays the resources that are described in open metadata, so it shows whatever has been catalogued: the [assets](/concepts/asset) created by Egeria's integration connectors as they catalog databases, file systems, event brokers and APIs; the [digital products](/concepts/digital-product) defined by product managers; the measurements recorded by [surveys](/concepts/survey-report); and the lineage captured from running pipelines.  The more of this that is in place, the more each resource page has to say.
 
-Resource Locator and Resource Explorer are two sides of the same activity.  Resource Explorer is for the curator: it surveys resources that are not yet in the catalog and publishes what is worth keeping.  Resource Locator is for the consumer who then needs to find and understand those resources.
+Resource Locator and [Resource Explorer](/user-interfaces/resource-explorer/overview) are two sides of the same activity.  Resource Explorer is for the curator: it surveys resources that are not yet in the catalog and publishes what is worth keeping.  Resource Locator is for the consumer who then needs to find and understand those resources.
 
 !!! info "Further information"
     * [The Catalog](/user-interfaces/the-catalog/overview) - the technical view of the same assets.
